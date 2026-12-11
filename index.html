@@ -578,7 +578,7 @@ function run(withFG){
     step++;day=step/4;
     m-=2.2;
     if(withFG&&m<35&&r>0){
-      m=62;r-=11;
+      m=62;r-=20;
       $('simDrops').style.transition='none';$('simDrops').setAttribute('opacity',1);
       setTimeout(()=>{$('simDrops').style.transition='opacity .8s';$('simDrops').setAttribute('opacity',0)},500);
       log(`💧 <b>Day ${Math.floor(day)}:</b> Soil hit 35%. Watered back to 62%.`);
